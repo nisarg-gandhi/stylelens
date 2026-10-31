@@ -1,0 +1,11 @@
+torch
+torchvision
+transformers<5
+faiss-cpu
+pillow
+numpy
+pandas
+scikit-learn
+matplotlib
+tqdm
+gradio
